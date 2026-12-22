@@ -1,0 +1,20 @@
+{
+  "account": {
+    "greeting": "¡Hola de nuevo, {nombre}!",
+    "signOut": "Cerrar sesión",
+    "settings": "Ajustes de la cuenta"
+  },
+  "cart": {
+    "empty": "Tu cesta está vacía",
+    "itemCount": "Artículos en tu cesta: {{count}}",
+    "remove": "Eliminar artículo",
+    "saved": "Has ahorrado %s"
+  },
+  "checkout": {
+    "address": "Dirección de entrega",
+    "confirmation": "El pedido {orderId} está en camino a {city}.",
+    "pay": "",
+    "total": "Total"
+  },
+  "legacy": "Oferta especial"
+}

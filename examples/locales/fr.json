@@ -1,0 +1,20 @@
+{
+  "account": {
+    "greeting": "Bon retour, {name} !",
+    "signOut": "Se déconnecter",
+    "settings": "Paramètres du compte"
+  },
+  "cart": {
+    "empty": "Votre panier est vide",
+    "itemCount": "Articles dans votre panier",
+    "remove": "Supprimer l’article",
+    "saved": "Vous avez économisé %s"
+  },
+  "checkout": {
+    "address": "Adresse de livraison",
+    "confirmation": "Votre commande {orderId} est en route vers {city}.",
+    "pay": "Payer maintenant",
+    "receipt": false,
+    "total": "Total"
+  }
+}

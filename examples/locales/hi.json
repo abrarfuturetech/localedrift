@@ -1,0 +1,19 @@
+{
+  "account": {
+    "greeting": "फिर से स्वागत है, {name}!",
+    "signOut": "साइन आउट करें",
+    "settings": "खाता सेटिंग"
+  },
+  "cart": {
+    "empty": "आपकी टोकरी खाली है",
+    "itemCount": "आपकी टोकरी में सामान: {{count}}",
+    "remove": "हटाएँ",
+    "saved": "आपने %s बचाए"
+  },
+  "checkout": {
+    "address": "डिलीवरी का पता",
+    "confirmation": "आपका ऑर्डर {orderId} {city} के रास्ते में है।",
+    "pay": "अभी भुगतान करें",
+    "total": "कुल"
+  }
+}

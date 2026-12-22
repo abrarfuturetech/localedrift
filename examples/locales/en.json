@@ -1,0 +1,20 @@
+{
+  "account": {
+    "greeting": "Welcome back, {name}!",
+    "signOut": "Sign out",
+    "settings": "Account settings"
+  },
+  "cart": {
+    "empty": "Your basket is empty",
+    "itemCount": "Items in your basket: {{count}}",
+    "remove": "Remove item",
+    "saved": "You saved %s"
+  },
+  "checkout": {
+    "address": "Delivery address",
+    "confirmation": "Order {orderId} is on its way to {city}.",
+    "pay": "Pay now",
+    "receipt": "Send receipt by email",
+    "total": "Total"
+  }
+}
