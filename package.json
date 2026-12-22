@@ -1,0 +1,23 @@
+{
+  "name": "localedrift",
+  "version": "0.1.0",
+  "description": "Check JSON translations and repair them in a portable, offline HTML report.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abrarfuturetech/localedrift.git"
+  },
+  "bin": { "localedrift": "./bin/localedrift.js" },
+  "exports": {
+    ".": "./src/analyze.js",
+    "./report": "./src/report.js"
+  },
+  "files": ["bin", "src", "examples"],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/localedrift.js examples/locales/en.json examples/locales --html report.html --fail-on none"
+  },
+  "keywords": ["i18n", "l10n", "translations", "localization", "json", "cli"]
+}
